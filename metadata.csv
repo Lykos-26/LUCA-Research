@@ -1,0 +1,26 @@
+Clean_ID,Domain,Species,UniProt_Accession,Length_aa,Reviewed
+Bact_Aquifex_aeolicus,Bact,Aquifex aeolicus,O67828,478,true
+Bact_Persephonella_marina,Bact,Persephonella marina,C0QTG7,477,false
+Bact_Thermotoga_maritima,Bact,Thermotoga maritima,O50550,468,true
+Bact_Petrotoga_mobilis,Bact,Petrotoga mobilis,A9BFX3,467,true
+Bact_Bacillus_subtilis,Bact,Bacillus subtilis,P37809,473,true
+Bact_Clostridium_acetobutylicum,Bact,Clostridium acetobutylicum,A6LQH6,463,true
+Bact_Moorella_thermoacetica,Bact,Moorella thermoacetica,Q2RFX9,462,true
+Bact_Prochlorococcus_marinus,Bact,Prochlorococcus marinus,A2C4I4,488,true
+Bact_Escherichia_coli,Bact,Escherichia coli,P0ABB6,460,true
+Bact_Geobacter_sulfurreducens,Bact,Geobacter sulfurreducens,Q74GY0,470,true
+Bact_Rhodospirillum_rubrum,Bact,Rhodospirillum rubrum,P05038,474,true
+Bact_Mycobacterium_tuberculosis,Bact,Mycobacterium tuberculosis,P9WPU4,486,true
+Bact_Streptomyces_coelicolor,Bact,Streptomyces coelicolor,P0A300,478,true
+Arch_Methanocaldococcus_jannaschii,Arch,Methanocaldococcus jannaschii,Q57670,587,true
+Arch_Methanothermobacter_thermautotrophicus,Arch,Methanothermobacter thermautotrophicus,O27036,584,true
+Arch_Archaeoglobus_fulgidus,Arch,Archaeoglobus fulgidus,O29101,581,true
+Arch_Thermococcus_kodakarensis,Arch,Thermococcus kodakarensis,Q5JIR3,585,true
+Arch_Halobacterium_salinarum,Arch,Halobacterium salinarum,B0R755,585,true
+Arch_Methanosarcina_acetivorans,Arch,Methanosarcina acetivorans,Q8TIJ1,578,true
+Arch_Sulfolobus_acidocaldarius,Arch,Sulfolobus acidocaldarius,Q4J8L9,592,true
+Arch_Pyrobaculum_aerophilum,Arch,Pyrobaculum aerophilum,Q8ZYR1,593,true
+Arch_Ignicoccus_hospitalis,Arch,Ignicoccus hospitalis,A8AC29,596,true
+Arch_Aeropyrum_pernix,Arch,Aeropyrum pernix,Q9YF35,597,true
+Arch_Nitrosopumilus_maritimus,Arch,Nitrosopumilus maritimus,A9A2R0,592,true
+Arch_Nitrososphaera_viennensis,Arch,Nitrososphaera viennensis,A0A060HN08,600,false
